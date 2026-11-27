@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q6 - User Registration</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.7.9/dist/axios.min.js" defer></script>
+  <script src="question6.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <a class="back-link" href="../index.html">Back to Assignment 10</a>
+    <header class="page-header"><p class="eyebrow">Question 6</p><h1>Create an account</h1><p>We check the Q6 user database for duplicate email addresses before creating an account.</p></header>
+    <section class="panel" aria-label="Registration">
+      <form id="registration-form" novalidate>
+        <label class="field" for="name">Name
+          <input id="name" name="name" autocomplete="name" required maxlength="80">
+          <span class="field-error" id="name-error"></span>
+        </label>
+        <label class="field" for="email">Email
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <span class="field-error" id="email-error"></span>
+        </label>
+        <button id="submit-registration" type="submit">Register</button>
+      </form>
+      <p id="registration-status" class="status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+</body>
+</html>

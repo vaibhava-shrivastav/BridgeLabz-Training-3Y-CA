@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q5 - College Timetable</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="question5.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <a class="back-link" href="../index.html">Back to Assignment 10</a>
+    <header class="page-header"><p class="eyebrow">Question 5</p><h1>College Timetable</h1><p>Choose a day to view its classes.</p></header>
+    <section class="panel" aria-label="Timetable">
+      <label class="inline-form" for="day-select">Weekday
+        <select id="day-select">
+          <option>Monday</option><option>Tuesday</option><option>Wednesday</option>
+          <option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option>
+        </select>
+      </label>
+      <p id="timetable-status" class="status" role="status" aria-live="polite">Loading timetable...</p>
+      <ul id="timetable-list" class="list"></ul>
+    </section>
+  </main>
+</body>
+</html>

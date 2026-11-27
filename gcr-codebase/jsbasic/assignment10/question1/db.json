@@ -1,0 +1,10 @@
+{
+  "products": [
+    { "id": 1, "name": "Everyday Backpack", "price": 54.99, "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=80" },
+    { "id": 2, "name": "Trail Running Shoes", "price": 89.5, "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80" },
+    { "id": 3, "name": "Insulated Water Bottle", "price": 22.0, "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=700&q=80" },
+    { "id": 4, "name": "Wireless Headphones", "price": 119.99, "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=80" },
+    { "id": 5, "name": "Classic Desk Lamp", "price": 36.75, "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=80" },
+    { "id": 6, "name": "Cotton Travel Pouch", "price": 14.25, "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=700&q=80" }
+  ]
+}

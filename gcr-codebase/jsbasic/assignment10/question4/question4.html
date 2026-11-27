@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q4 - Multi-API Dashboard</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="question4.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <a class="back-link" href="../index.html">Back to Assignment 10</a>
+    <header class="page-header"><p class="eyebrow">Question 4</p><h1>Store Dashboard</h1><p>Three endpoints load concurrently from the Q4 data file.</p></header>
+    <p id="dashboard-warning" class="status error" role="status" aria-live="polite" hidden>Some data could not be loaded.</p>
+    <section class="metric-grid" aria-label="Store totals">
+      <article class="metric-card"><h2>Total users</h2><p id="user-count" class="metric-value skeleton skeleton-line" aria-label="Loading users">0</p></article>
+      <article class="metric-card"><h2>Total orders</h2><p id="order-count" class="metric-value skeleton skeleton-line" aria-label="Loading orders">0</p></article>
+      <article class="metric-card"><h2>Total products</h2><p id="product-count" class="metric-value skeleton skeleton-line" aria-label="Loading products">0</p></article>
+    </section>
+  </main>
+</body>
+</html>

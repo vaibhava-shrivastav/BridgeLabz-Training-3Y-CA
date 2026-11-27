@@ -1,0 +1,10 @@
+{
+  "employees": [
+    { "id": 1, "name": "Amara Johnson", "status": "active" },
+    { "id": 2, "name": "Ethan Lee", "status": "inactive" },
+    { "id": 3, "name": "Sofia Patel", "status": "active" },
+    { "id": 4, "name": "Noah Garcia", "status": "inactive" },
+    { "id": 5, "name": "Mina Chen", "status": "active" },
+    { "id": 6, "name": "Oliver Davis", "status": "active" }
+  ]
+}

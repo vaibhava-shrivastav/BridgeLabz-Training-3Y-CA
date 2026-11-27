@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q3 - Task Manager</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="question3.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <a class="back-link" href="../index.html">Back to Assignment 10</a>
+    <header class="page-header"><p class="eyebrow">Question 3</p><h1>Task Manager</h1><p>Filter tasks by priority or completion status.</p></header>
+    <section class="panel" aria-label="Task filters and list">
+      <label class="inline-form" for="task-filter">Show tasks
+        <select id="task-filter">
+          <option value="all">All tasks</option>
+          <option value="low">Low priority</option>
+          <option value="medium">Medium priority</option>
+          <option value="high">High priority</option>
+          <option value="completed">Completed</option>
+        </select>
+      </label>
+      <p id="task-status" class="status" role="status" aria-live="polite">Loading tasks...</p>
+      <ul id="task-list" class="list"></ul>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "users": [
+    { "id": 1, "name": "Aiden Brooks", "email": "aiden@example.com" },
+    { "id": 2, "name": "Maya Singh", "email": "maya@example.com" },
+    { "id": 3, "name": "Leo Chen", "email": "leo@example.com" },
+    { "id": 4, "name": "Zara Patel", "email": "zara@example.com" },
+    { "id": 5, "name": "Eli Martin", "email": "eli@example.com" },
+    { "id": 6, "name": "Nina James", "email": "nina@example.com" }
+  ],
+  "orders": [
+    { "id": 101, "userId": 1, "total": 74.5, "status": "shipped" },
+    { "id": 102, "userId": 2, "total": 129.0, "status": "processing" },
+    { "id": 103, "userId": 3, "total": 42.25, "status": "delivered" },
+    { "id": 104, "userId": 4, "total": 215.8, "status": "shipped" },
+    { "id": 105, "userId": 5, "total": 18.99, "status": "processing" },
+    { "id": 106, "userId": 6, "total": 96.0, "status": "delivered" }
+  ],
+  "products": [
+    { "id": 201, "name": "Notebook Set", "price": 12.5, "stock": 35 },
+    { "id": 202, "name": "Desk Organizer", "price": 28.0, "stock": 14 },
+    { "id": 203, "name": "USB-C Hub", "price": 39.99, "stock": 22 },
+    { "id": 204, "name": "Reading Light", "price": 19.75, "stock": 11 },
+    { "id": 205, "name": "Laptop Stand", "price": 44.0, "stock": 8 },
+    { "id": 206, "name": "Travel Mug", "price": 16.25, "stock": 29 }
+  ]
+}

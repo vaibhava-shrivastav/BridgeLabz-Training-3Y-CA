@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q1 - Real-Time Product Search</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="question1.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <a class="back-link" href="../index.html">Back to Assignment 10</a>
+    <header class="page-header"><p class="eyebrow">Question 1</p><h1>Product Search</h1><p>Search products by name as you type.</p></header>
+    <section class="panel" aria-label="Product search">
+      <label class="field" for="search-input">Search products
+        <input id="search-input" type="search" autocomplete="off" placeholder="Try backpack or headphones">
+      </label>
+      <p id="search-status" class="status" role="status" aria-live="polite">Type to search products.</p>
+      <div id="results" class="product-grid" aria-live="polite"></div>
+    </section>
+  </main>
+</body>
+</html>
