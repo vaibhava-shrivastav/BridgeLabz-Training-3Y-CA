@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q9 - Multi-jQuery Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="question9.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Learning Dashboard</h1>
+      <p class="muted">Two jQuery versions share this page safely with <code>noConflict()</code>.</p>
+      <button id="show-notification" type="button">View notification</button>
+    </header>
+    <section aria-labelledby="carousel-heading">
+      <h2 id="carousel-heading">Featured learning</h2>
+      <div id="carousel" aria-live="polite">
+        <article class="carousel-slide"><h2>Start with the basics</h2><p>Build a strong foundation one lesson at a time.</p></article>
+        <article class="carousel-slide"><h2>Practice makes progress</h2><p>Try a short exercise and put new ideas to work.</p></article>
+        <article class="carousel-slide"><h2>Keep moving forward</h2><p>Celebrate each milestone on your learning path.</p></article>
+      </div>
+      <p class="muted">Carousel rotates automatically every four seconds.</p>
+    </section>
+    <section class="card-grid" aria-label="Dashboard widgets">
+      <article class="widget" tabindex="0" data-tooltip="See your learning streak and weekly goals."><h2>Progress</h2><p>3 courses in progress</p></article>
+      <article class="widget" tabindex="0" data-tooltip="Review recently added courses."><h2>New courses</h2><p>12 courses this month</p></article>
+      <article class="widget" tabindex="0" data-tooltip="Your upcoming live learning sessions."><h2>Schedule</h2><p>Next session: Thursday</p></article>
+      <article class="widget" tabindex="0" data-tooltip="Check badges earned on your journey."><h2>Achievements</h2><p>8 badges earned</p></article>
+      <article class="widget" tabindex="0" data-tooltip="Continue from your last lesson."><h2>Recently viewed</h2><p>Accessible interface design</p></article>
+    </section>
+  </main>
+  <div id="notification-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <section class="modal">
+      <h2 id="modal-title">Notification</h2>
+      <p>Your weekly learning summary is ready to view.</p>
+      <button id="close-notification" type="button">Close</button>
+    </section>
+  </div>
+</body>
+</html>

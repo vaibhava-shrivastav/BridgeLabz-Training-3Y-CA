@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q6 - Subscription Panel</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="question6.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><h1>Notification Preferences</h1><p class="muted">Manage the topics you want to hear about.</p></header>
+    <section aria-label="Subscription settings">
+      <div class="controls"><button id="subscribe" type="button">Subscribe</button><button id="unsubscribe" class="secondary" type="button">Unsubscribe</button></div>
+      <p id="subscription-status" class="status-message" role="status">Notifications are currently off.</p>
+      <form id="topic-form" class="inline-form">
+        <label for="topic-name">Add a topic</label><input id="topic-name" required maxlength="50" placeholder="e.g. Product updates"><button type="submit">Add topic</button>
+      </form>
+      <ul id="topic-list" class="topic-list" aria-label="Subscription topics">
+        <li><span>Product news</span><span class="topic-actions"><button class="topic-toggle secondary" type="button" aria-pressed="false">Enable</button><button class="remove-topic secondary" type="button">Remove</button></span></li>
+        <li><span>Learning events</span><span class="topic-actions"><button class="topic-toggle secondary" type="button" aria-pressed="false">Enable</button><button class="remove-topic secondary" type="button">Remove</button></span></li>
+        <li><span>Community stories</span><span class="topic-actions"><button class="topic-toggle secondary" type="button" aria-pressed="false">Enable</button><button class="remove-topic secondary" type="button">Remove</button></span></li>
+        <li><span>Weekly digest</span><span class="topic-actions"><button class="topic-toggle secondary" type="button" aria-pressed="false">Enable</button><button class="remove-topic secondary" type="button">Remove</button></span></li>
+        <li><span>Special offers</span><span class="topic-actions"><button class="topic-toggle secondary" type="button" aria-pressed="false">Enable</button><button class="remove-topic secondary" type="button">Remove</button></span></li>
+      </ul>
+      <div id="action-message" aria-live="polite"></div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q5 - Team Directory</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="question5.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><h1>Our Team</h1><p class="muted">Select managers, departments, or an employee to explore the directory.</p></header>
+    <section class="team-panel" aria-label="Team directory">
+      <div class="controls"><button id="toggle-team" class="secondary" type="button">Collapse team</button><button id="random-employee" type="button">Select random employee</button></div>
+      <section class="department" aria-labelledby="engineering">
+        <h2 id="engineering" class="department-title">Engineering</h2>
+        <article class="team-member manager" data-name="Maya Chen"><button class="manager-button secondary" type="button">Manager: Maya Chen</button></article><p class="contact-info">maya.chen@example.com - Ext. 201</p>
+        <article class="team-member" data-name="Noah Patel" data-manager="Maya Chen"><strong>Noah Patel</strong></article><p class="contact-info">noah.patel@example.com - Ext. 214</p>
+        <article class="team-member" data-name="Ava Brooks" data-manager="Maya Chen"><strong>Ava Brooks</strong></article><p class="contact-info">ava.brooks@example.com - Ext. 215</p>
+      </section>
+      <section class="department" aria-labelledby="design">
+        <h2 id="design" class="department-title">Design</h2>
+        <article class="team-member manager" data-name="Leo Martin"><button class="manager-button secondary" type="button">Manager: Leo Martin</button></article><p class="contact-info">leo.martin@example.com - Ext. 301</p>
+        <article class="team-member" data-name="Sofia Kim" data-manager="Leo Martin"><strong>Sofia Kim</strong></article><p class="contact-info">sofia.kim@example.com - Ext. 312</p>
+        <article class="team-member" data-name="Ethan Ross" data-manager="Leo Martin"><strong>Ethan Ross</strong></article><p class="contact-info">ethan.ross@example.com - Ext. 313</p>
+      </section>
+      <section class="department" aria-label="Operations">
+        <h2 class="department-title">Operations</h2>
+        <article class="team-member manager" data-name="Ivy Singh"><button class="manager-button secondary" type="button">Manager: Ivy Singh</button></article><p class="contact-info">ivy.singh@example.com - Ext. 401</p>
+        <article class="team-member" data-name="Liam Chen" data-manager="Ivy Singh"><strong>Liam Chen</strong></article><p class="contact-info">liam.chen@example.com - Ext. 412</p>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

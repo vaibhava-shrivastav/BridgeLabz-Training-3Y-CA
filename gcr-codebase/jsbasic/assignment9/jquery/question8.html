@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q8 - Blog Post Manager</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="question8.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><h1>Blog Post Manager</h1><p class="muted">Add posts, mark featured content, and organize tags.</p></header>
+    <section aria-label="Post controls">
+      <div class="controls"><button id="add-post" type="button">Add New Post</button><button id="prepend-post" class="secondary" type="button">Prepend Featured Post</button><button id="remove-last" class="secondary" type="button">Remove Last Post</button></div>
+      <div class="inline-form" style="margin-top: 14px"><label for="tag-input">Tag</label><input id="tag-input" maxlength="30" placeholder="e.g. jQuery"><label for="keyword-input">Highlight keyword</label><input id="keyword-input" placeholder="e.g. design"><button id="highlight-keyword" class="secondary" type="button">Highlight</button></div>
+      <ol id="post-list" class="post-list">
+        <li class="post"><h2>Designing for Everyone</h2><p>Small accessibility choices make a big difference for every reader.</p><div class="post-actions"><button class="tag-before secondary" type="button">Tag before</button><button class="tag-after secondary" type="button">Tag after</button></div></li>
+        <li class="post"><h2>Learning in Small Steps</h2><p>Consistent practice helps new skills become lasting habits.</p><div class="post-actions"><button class="tag-before secondary" type="button">Tag before</button><button class="tag-after secondary" type="button">Tag after</button></div></li>
+        <li class="post"><h2>A Better Web</h2><p>Thoughtful design can make online experiences easier to use.</p><div class="post-actions"><button class="tag-before secondary" type="button">Tag before</button><button class="tag-after secondary" type="button">Tag after</button></div></li>
+        <li class="post"><h2>Build with Curiosity</h2><p>Curiosity turns everyday problems into opportunities to improve.</p><div class="post-actions"><button class="tag-before secondary" type="button">Tag before</button><button class="tag-after secondary" type="button">Tag after</button></div></li>
+        <li class="post"><h2>Keeping Ideas Organized</h2><p>A simple workflow helps teams share and refine ideas.</p><div class="post-actions"><button class="tag-before secondary" type="button">Tag before</button><button class="tag-after secondary" type="button">Tag after</button></div></li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q7 - Course Search</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="question7.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><h1>Find a Course</h1><p class="muted">Search by course name or topic. Results update as you type.</p></header>
+    <section aria-label="Course search">
+      <div class="inline-form"><label for="course-search">Search courses</label><input id="course-search" type="search" placeholder="Try &quot;design&quot;"><button id="clear-search" class="secondary" type="button">Clear</button></div>
+      <p id="course-count" class="status-message" aria-live="polite"></p>
+      <ul id="course-list" class="course-list">
+        <li class="course"><h2>JavaScript Foundations</h2><p>Programming - Build confidence with core language concepts.</p></li>
+        <li class="course"><h2>Responsive Web Design</h2><p>Design - Create accessible layouts for every screen.</p></li>
+        <li class="course"><h2>Data Analysis with Python</h2><p>Data - Explore and visualize real-world datasets.</p></li>
+        <li class="course"><h2>Product Design Basics</h2><p>Design - Learn research, prototyping, and usability.</p></li>
+        <li class="course"><h2>Cloud Computing Essentials</h2><p>Technology - Understand modern cloud infrastructure.</p></li>
+        <li class="course"><h2>UX Writing Workshop</h2><p>Writing - Create clear and helpful product language.</p></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

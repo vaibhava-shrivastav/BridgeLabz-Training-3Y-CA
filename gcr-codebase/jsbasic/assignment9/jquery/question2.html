@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q2 - Product Highlights</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="question2.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><h1>Everyday Essentials</h1><p class="muted">Choose a product to see it highlighted. Hover for details.</p></header>
+    <section class="card-grid" aria-label="Products">
+      <article class="product" data-discount="true" data-stock="in">
+        <h2>Canvas Backpack</h2><p>$48.00 <span class="product-details">20% off today. Recycled canvas with a padded laptop sleeve.</span></p>
+        <button class="favorite" type="button" aria-pressed="false">Favorite</button>
+      </article>
+      <article class="product" data-discount="false" data-stock="in">
+        <h2>Insulated Bottle</h2><p>$24.00 <span class="product-details">Keeps drinks cold for 24 hours and fits most cup holders.</span></p>
+        <button class="favorite" type="button" aria-pressed="false">Favorite</button>
+      </article>
+      <article class="product" data-discount="true" data-stock="out">
+        <h2>Desk Lamp</h2><p>$32.00 <span class="product-details">Save 15%. Adjustable brightness with a warm reading mode.</span></p>
+        <button class="favorite" type="button" aria-pressed="false">Favorite</button>
+      </article>
+      <article class="product" data-discount="false" data-stock="in">
+        <h2>Wireless Mouse</h2><p>$19.00 <span class="product-details">Quiet clicks, ergonomic shape, and a long-lasting battery.</span></p>
+        <button class="favorite" type="button" aria-pressed="false">Favorite</button>
+      </article>
+      <article class="product" data-discount="true" data-stock="in">
+        <h2>Travel Mug</h2><p>$18.00 <span class="product-details">Save 10%. Leak-resistant lid and double-wall insulation.</span></p>
+        <button class="favorite" type="button" aria-pressed="false">Favorite</button>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

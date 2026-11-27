@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q3 - Interactive FAQ</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="question3.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><h1>Frequently Asked Questions</h1><p class="muted">Click to open an answer; double-click any question to close them all.</p></header>
+    <section class="faq-list" aria-label="Frequently asked questions">
+      <article class="faq-item"><button class="faq-question" type="button" aria-expanded="false">How do I create an account?</button><div class="answer"><p>Select Sign up and complete the registration form.</p><label>Was this helpful? <input type="text" placeholder="Your feedback"></label></div></article>
+      <article class="faq-item"><button class="faq-question" type="button" aria-expanded="false">Can I change my plan later?</button><div class="answer"><p>Yes. You can update or cancel your plan in account settings.</p><label>Was this helpful? <input type="text" placeholder="Your feedback"></label></div></article>
+      <article class="faq-item"><button class="faq-question" type="button" aria-expanded="false">Which payment methods are accepted?</button><div class="answer"><p>Major credit cards and supported digital wallets are accepted.</p><label>Was this helpful? <input type="text" placeholder="Your feedback"></label></div></article>
+      <article class="faq-item"><button class="faq-question" type="button" aria-expanded="false">How can I contact support?</button><div class="answer"><p>Send a message to support@example.com and our team will help.</p><label>Was this helpful? <input type="text" placeholder="Your feedback"></label></div></article>
+      <article class="faq-item"><button class="faq-question" type="button" aria-expanded="false">Where can I update my profile?</button><div class="answer"><p>Open your profile menu and choose Account details.</p><label>Was this helpful? <input type="text" placeholder="Your feedback"></label></div></article>
+    </section>
+  </main>
+</body>
+</html>
